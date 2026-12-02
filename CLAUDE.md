@@ -7,6 +7,7 @@ Read [AGENTS.md](./AGENTS.md) first for workspace rules, exact commands, and the
 - Core rules & workflow guardrails: `AGENTS.md` and `.agents/rules/core-guardrails.md`
 - Engineering standards: `standards/{product-discovery,architecture-and-stack,design-system,frontend,backend,database,security,testing-and-ops}.md`
 - Architecture presets: `presets/{static-site,fullstack-web-app,existing-project,python-fastapi-ai}.md`
+- Licensed template catalog: `templates/catalog.json` (`layout-and-tokens-only` selection before UI build)
 - Step-by-step workflows: `.agents/skills/{scope-and-brief,design-direction-and-review,feature-end-to-end,security-audit,release-readiness}/SKILL.md`
 - Adapter notes & verification status: `adapters/claude-code.md` and `adapters/README.md`
 

@@ -12,13 +12,14 @@ description: >-
 Activate before writing pages, layouts, or styles—and again during visual/accessibility verification—so interfaces are intentionally designed around the domain rather than defaulting to generic AI gradients, glassmorphism, or fabricated marketing copy.
 
 ## Inputs
-- Target `project/brief.md` (audience, domain, locale, brand references)
+- Target `project/brief.md` (audience, domain, locale, brand references, and locked `templates/catalog.json` entry if selected)
+- Licensed template catalog: [templates/catalog.json](../../../templates/catalog.json)
 - Design & frontend rules: [standards/design-system.md](../../../standards/design-system.md), [standards/frontend.md](../../../standards/frontend.md)
 - Existing design tokens/stylesheets (e.g. `src/app/globals.css`) and captured screenshots (`360px`, `768px`, `1440px`)
 
 ## Steps
 1. Ground the aesthetic in the actual audience, content hierarchy, and primary workflow.
-2. Propose **2 distinct visual directions** covering typography pairing, surface/accent palette, information density, layout chrome, and motion character; select one and document the justification in `project/brief.md` or `docs/design-review.md`.
+2. If a `templates/catalog.json` template was locked during `scope-and-brief`, use it as the structural/aesthetic baseline (`layout-and-tokens-only`) while still documenting **2 distinct visual directions** (e.g., the catalog baseline vs. an alternative token/density treatment) and justifying the chosen direction in `project/brief.md` or `docs/design-review.md`. Never copy raw template code blindly; preserve `templates/fullstack/` security, RBAC, WCAG 2.2 AA, and all 7 UI states.
 3. Reject cliché AI defaults (purple/neon gradients, gratuitous glassmorphism, unmotivated bento grids, `Hero + 3 Cards + Pricing + FAQ` boilerplate) and forbid fake testimonials, invented logos, fabricated uptime/customer stats, and AI meta-text.
 4. Define CSS custom-property tokens (`globals.css`) for colors, spacing scale, type scale (with tabular numerals for numbers/IDs), borders, radii, and reduced-motion overrides, and style accessible primitives cleanly.
 5. Log every font, icon library, and image asset with its source and license (e.g., SIL OFL 1.1, MIT, original/owned).

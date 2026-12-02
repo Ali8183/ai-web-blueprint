@@ -8,6 +8,7 @@ Workspace pointer for Antigravity and Gemini CLI agents. Read [AGENTS.md](./AGEN
 - On-demand skills: `.agents/skills/<name>/SKILL.md` (`scope-and-brief`, `design-direction-and-review`, `feature-end-to-end`, `security-audit`, `release-readiness`)
 - Standards router: `standards/*.md` (`product-discovery`, `architecture-and-stack`, `design-system`, `frontend`, `backend`, `database`, `security`, `testing-and-ops`)
 - Stack profiles: `presets/*.md` (`static-site` is guidance-only; `fullstack-web-app` matches `templates/fullstack/`)
+- Licensed template catalog: `templates/catalog.json` (scan & lock 1 primary template before UI build; adapt layout & tokens only)
 - Project brief/acceptance/traceability templates: `project/*.template.md`
 
 ## Evidence & Honesty Rule

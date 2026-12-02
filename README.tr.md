@@ -64,8 +64,14 @@ npm run fullstack:dev
 Bu şablon deposunun içinde değil, temiz bir proje klasöründe çalışmak için:
 
 ```powershell
-npm run create:project -- --name benim-projem --target C:\projeler\benim-projem
+# Lisansı doğrulanmış açık kaynak UI/yerleşim kataloğunu (templates/catalog.json) listele
+npm run create:project -- --list-templates
+
+# İsteğe bağlı şablon referansıyla yeni proje oluştur (.blueprint-manifest.json içine işlenir)
+npm run create:project -- --name benim-projem --target C:\projeler\benim-projem --template shadcn-admin-dashboard
 ```
+
+Yapay zeka ajanı da yeni bir site/uygulama isteği aldığında önce `templates/catalog.json` kataloğunu tarar, en uygun 1 ana şablonu (ve en fazla 2 alternatifi) seçip `layout-and-tokens-only` sınırıyla uyarlar; `templates/fullstack/` güvenlik ve RBAC omurgasını ise aynen korur.
 
 Oluşturulan projede `cd C:\projeler\benim-projem` sonrası `npm install`, `Copy-Item .env.example .env`, `npm run db:migrate`, `npm run dev` adımlarını izleyebilirsiniz. Ayrıca oluşturulan projede sürüm takibi için `.blueprint-manifest.json` dosyası kaydedilir (`docs/upgrading.md`).
 

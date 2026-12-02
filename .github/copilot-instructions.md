@@ -4,7 +4,7 @@
 Read `AGENTS.md` and the relevant `standards/` and `presets/` guides before proposing or editing code in this repository.
 
 ## Core Rules
-- Clarify requirements across the 7 dimensions (`standards/product-discovery.md`) and record `REQ-XXX` IDs before building.
+- Clarify requirements across the 7 dimensions (`standards/product-discovery.md`), scan `templates/catalog.json` to lock 1 licensed visual/layout reference (`layout-and-tokens-only`), and record `REQ-XXX` IDs before building.
 - Simple brochure/portfolio sites follow `presets/static-site.md` (guidance only) and MUST NOT add auth, databases, or admin panels.
 - Full-stack multi-tenant apps follow `presets/fullstack-web-app.md` (matching `templates/fullstack/`): Next.js App Router, TypeScript, Drizzle ORM, PostgreSQL/PGlite, Zod, Vitest, Playwright.
 - Enforce server-side auth (`401`), RBAC (`403`), tenant `organizationId` isolation, CSRF Origin checks, bounded pagination (`limit <= 50`), versioned Drizzle migrations, and production fail-closed env validation (`standards/security.md`).

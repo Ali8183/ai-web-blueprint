@@ -12,7 +12,7 @@ Use these prompts after opening this repository locally in a repository-aware AI
 Replace `[FİKİR]` with your site or web application idea before sending:
 
 ```text
-Bu çalışma alanındaki AGENTS.md ve görevimle ilgili standards/preset dosyalarını oku. İlgili dosya yollarını ve seçtiğin profili belirt. Site fikrim: [FİKİR]. Eksik kritik bilgileri netleştir; brief, tasarım yönü ve kabul ölçütlerini kaydet. Ardından gerçek çalışan uygulamayı oluştur, kontrolleri çalıştır ve kanıtları raporla. Çalıştırılmayan testleri açıkça ayır. Güvenlik veya tasarım kalitesi hakkında doğrulanmamış garanti verme.
+Bu çalışma alanındaki AGENTS.md ve görevimle ilgili standards/preset dosyalarını oku. İlgili dosya yollarını ve seçtiğin profili belirt. Site fikrim: [FİKİR]. Eksik kritik bilgileri netleştir; templates/catalog.json içinden en uygun açık kaynak şablon referansını (id, lisans, kaynak URL) seçip brief, tasarım yönü ve kabul ölçütlerini kaydet. Ardından gerçek çalışan uygulamayı oluştur, kontrolleri çalıştır ve kanıtları raporla. Çalıştırılmayan testleri açıkça ayır. Güvenlik veya tasarım kalitesi hakkında doğrulanmamış garanti verme.
 ```
 
 ### Example Filled Prompt (TR)
@@ -28,7 +28,7 @@ Bu çalışma alanındaki AGENTS.md ve görevimle ilgili standards/preset dosyal
 Replace `[IDEA]` with your site or web application idea before sending:
 
 ```text
-Read AGENTS.md and the standards/ and presets/ files relevant to my task in this workspace. State the exact file paths you read and the profile you selected. My site idea: [IDEA]. Clarify any missing critical details; record the brief, visual direction, and acceptance criteria. Then build the working application, run verification checks, and report observed evidence. Explicitly separate any tests or checks that were not run. Do not make unverified guarantees about security or design quality.
+Read AGENTS.md and the standards/ and presets/ files relevant to my task in this workspace. State the exact file paths you read and the profile you selected. My site idea: [IDEA]. Clarify any missing critical details; select the best-fit open-source reference from templates/catalog.json (recording its id, license, and source_url) and record the brief, visual direction, and acceptance criteria. Then build the working application, run verification checks, and report observed evidence. Explicitly separate any tests or checks that were not run. Do not make unverified guarantees about security or design quality.
 ```
 
 ---

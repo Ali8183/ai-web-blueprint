@@ -1,0 +1,577 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-03",
+  "allowed_licenses": ["MIT", "Apache-2.0", "BSD-3-Clause", "ISC", "CC0-1.0"],
+  "allowed_presets": [
+    "fullstack-web-app",
+    "static-site",
+    "existing-project",
+    "python-fastapi-ai"
+  ],
+  "categories": [
+    "saas-landing",
+    "admin-analytics-dashboard",
+    "multi-tenant-workspace-crud",
+    "ecommerce-storefront",
+    "portfolio-agency-brand",
+    "docs-knowledge-base-blog",
+    "booking-studio-local-business",
+    "ai-chat-prompt-ui",
+    "directory-marketplace",
+    "corporate-b2b"
+  ],
+  "templates": [
+    {
+      "id": "shadcn-landing-page",
+      "name": "Shadcn Landing Page",
+      "category": "saas-landing",
+      "tags": ["saas", "landing", "marketing", "pricing", "faq", "tailwind", "shadcn"],
+      "best_for": "Product launches, SaaS marketing sites, and conversion-focused landing pages needing clean section rhythm.",
+      "avoid_for": "Authenticated multi-tenant dashboards or heavy transactional CRUD apps.",
+      "preset_compatibility": ["static-site", "existing-project"],
+      "source_url": "https://github.com/nobruf/shadcn-landing-page",
+      "demo_url": "https://shadcn-landing-page-livid.vercel.app",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "crisp editorial product marketing with restrained contrast",
+        "typography": "clean geometric sans-serif headings with high-legibility body copy",
+        "density": "airy",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Adapt section cadence, hero/feature hierarchy, and token palette via CSS custom properties; replace any generic marketing copy or placeholder testimonials with real domain content."
+      }
+    },
+    {
+      "id": "nextjs-landing-starter",
+      "name": "Next.js Landing Page Starter",
+      "category": "saas-landing",
+      "tags": ["nextjs", "tailwind", "landing", "startup", "typescript"],
+      "best_for": "Lightweight marketing sites and early-stage SaaS product pages with minimal client JS.",
+      "avoid_for": "Complex multi-role workspaces or data-dense tables.",
+      "preset_compatibility": ["static-site", "existing-project"],
+      "source_url": "https://github.com/ixartz/Next-JS-Landing-Page-Starter-Template",
+      "demo_url": "https://creativedesignsguru.com",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "structured, approachable product showcase",
+        "typography": "neutral sans-serif with clear typographic scale",
+        "density": "balanced",
+        "color_modes": ["light"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Reuse section grid and CTA placement; enforce Next.js App Router RSC defaults, self-hosted fonts, and all 7 UI states on interactive forms."
+      }
+    },
+    {
+      "id": "shadcn-admin-dashboard",
+      "name": "Shadcn Admin Dashboard",
+      "category": "admin-analytics-dashboard",
+      "tags": ["admin", "dashboard", "analytics", "sidebar", "tables", "rbac"],
+      "best_for": "Operations consoles, internal back-offices, and analytics dashboards with sidebar navigation and data tables.",
+      "avoid_for": "Public marketing brochures or editorial portfolios.",
+      "preset_compatibility": ["fullstack-web-app", "existing-project"],
+      "source_url": "https://github.com/satnaing/shadcn-admin",
+      "demo_url": "https://shadcn-admin.netlify.app/",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "utilitarian high-contrast workspace with tabular precision",
+        "typography": "compact sans-serif with tabular numerals for metrics and IDs",
+        "density": "compact",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Map sidebar shell, command bar, and table density onto templates/fullstack/ while keeping server-side auth, RBAC, tenant scoping, and URL searchParams state."
+      }
+    },
+    {
+      "id": "next-shadcn-dashboard-starter",
+      "name": "Next.js Shadcn Dashboard Starter",
+      "category": "admin-analytics-dashboard",
+      "tags": ["nextjs", "app-router", "dashboard", "charts", "kanban", "analytics"],
+      "best_for": "Next.js App Router analytics dashboards, KPI tracking views, and team operations panels.",
+      "avoid_for": "Static brochure sites without authentication or reporting.",
+      "preset_compatibility": ["fullstack-web-app", "existing-project"],
+      "source_url": "https://github.com/Kiranism/next-shadcn-dashboard-starter",
+      "demo_url": "https://dub.sh/shadcn-dashboard",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "clean modular analytics surface with crisp hairlines",
+        "typography": "sans-serif UI headers with monospace/tabular-nums KPI figures",
+        "density": "compact",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Adopt App Router dashboard layout and card/chart framing; replace mock client auth with templates/fullstack/ server-verified session and Drizzle queries."
+      }
+    },
+    {
+      "id": "tailadmin-nextjs-dashboard",
+      "name": "TailAdmin Free Next.js Dashboard",
+      "category": "admin-analytics-dashboard",
+      "tags": ["tailadmin", "nextjs", "analytics", "ecommerce-admin", "charts", "forms"],
+      "best_for": "Metric-heavy business admin panels, financial/commerce reporting, and multi-widget overview screens.",
+      "avoid_for": "Minimalist editorial sites or public documentation.",
+      "preset_compatibility": ["fullstack-web-app", "existing-project"],
+      "source_url": "https://github.com/tailadmin/free-nextjs-admin-dashboard",
+      "demo_url": "https://nextjs-demo.tailadmin.com",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "classic enterprise reporting console",
+        "typography": "high-contrast sans-serif with structured card headers",
+        "density": "compact",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Extract grid proportions and KPI card hierarchy into CSS custom-property tokens; enforce accessible focus rings and 7 UI states on all widgets."
+      }
+    },
+    {
+      "id": "vercel-postgres-admin-template",
+      "name": "Vercel Postgres NextAuth Admin Template",
+      "category": "admin-analytics-dashboard",
+      "tags": ["postgres", "admin", "crud", "table", "search", "pagination"],
+      "best_for": "Focused server-rendered CRUD tables, inventory lists, and searchable admin ledgers.",
+      "avoid_for": "Marketing landing pages or media-heavy portfolios.",
+      "preset_compatibility": ["fullstack-web-app", "existing-project"],
+      "source_url": "https://github.com/vercel/nextjs-postgres-nextauth-tailwindcss-template",
+      "demo_url": "https://next-admin-dash.vercel.app/",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "minimalist utilitarian table-first interface",
+        "typography": "system/editorial sans with crisp border hairlines",
+        "density": "balanced",
+        "color_modes": ["light"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Use URL-driven search/pagination table layout; back all queries with templates/fullstack/ Drizzle services, organizationId scoping, and bounded limit <= 50."
+      }
+    },
+    {
+      "id": "next-saas-stripe-starter",
+      "name": "Next.js SaaS Stripe Starter",
+      "category": "multi-tenant-workspace-crud",
+      "tags": ["saas", "workspace", "billing", "crud", "nextjs", "drizzle"],
+      "best_for": "Full-stack subscription SaaS apps combining marketing pages, user dashboard, and settings CRUD.",
+      "avoid_for": "Simple static sites that do not need accounts or databases.",
+      "preset_compatibility": ["fullstack-web-app"],
+      "source_url": "https://github.com/mickasmt/next-saas-stripe-starter",
+      "demo_url": "https://next-saas-stripe-starter.vercel.app",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "polished modern workspace with clear marketing-to-app transition",
+        "typography": "expressive display headline paired with clean UI sans",
+        "density": "balanced",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Adopt navigation split between public landing and /app workspace; preserve templates/fullstack/ auth, CSRF, RBAC, and Drizzle migrations."
+      }
+    },
+    {
+      "id": "saas-boilerplate-nextjs",
+      "name": "Next.js Multi-Tenant SaaS Boilerplate",
+      "category": "multi-tenant-workspace-crud",
+      "tags": ["multi-tenant", "organizations", "rbac", "crud", "saas", "nextjs"],
+      "best_for": "Team workspaces, organization-scoped CRUD apps, and B2B SaaS products with role management.",
+      "avoid_for": "Single-page portfolios or static brochure sites.",
+      "preset_compatibility": ["fullstack-web-app"],
+      "source_url": "https://github.com/ixartz/SaaS-Boilerplate",
+      "demo_url": "https://react-saas.com/",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "structured B2B workspace with organization switcher chrome",
+        "typography": "clean neutral sans with clear form hierarchy",
+        "density": "balanced",
+        "color_modes": ["light"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Reference team/organization switcher UX and settings layout; keep all tenant isolation, mass-assignment rejection, and session checks inside templates/fullstack/."
+      }
+    },
+    {
+      "id": "shadcn-taxonomy",
+      "name": "Taxonomy Content & Workspace App",
+      "category": "multi-tenant-workspace-crud",
+      "tags": ["nextjs", "app-router", "crud", "editor", "mdx", "workspace"],
+      "best_for": "Content workspaces, document/post management apps, and clean App Router CRUD dashboards.",
+      "avoid_for": "E-commerce checkouts or heavy BI chart suites.",
+      "preset_compatibility": ["fullstack-web-app", "existing-project"],
+      "source_url": "https://github.com/shadcn-ui/taxonomy",
+      "demo_url": null,
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "restrained editorial-meets-workspace minimalism",
+        "typography": "editorial display headings with generous whitespace",
+        "density": "airy",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Use list/editor layout patterns and typography rhythm; implement all persistence, auth, and validation on templates/fullstack/ server services."
+      }
+    },
+    {
+      "id": "vercel-commerce",
+      "name": "Next.js Commerce Storefront (Reference)",
+      "category": "ecommerce-storefront",
+      "tags": ["ecommerce", "storefront", "catalog", "cart", "product-grid", "nextjs"],
+      "best_for": "Product catalogs, retail storefronts, and clean grid-based shopping experiences.",
+      "avoid_for": "B2B admin panels or documentation portals.",
+      "preset_compatibility": ["fullstack-web-app", "existing-project"],
+      "source_url": "https://github.com/vercel/commerce",
+      "demo_url": null,
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "high-contrast gallery storefront focused on product imagery",
+        "typography": "sharp geometric sans with tabular pricing numerals",
+        "density": "balanced",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Archived reference repo: adapt only the product grid, detail gallery, and slide-over cart drawer layout onto fresh Next.js 16 + Drizzle/server patterns."
+      }
+    },
+    {
+      "id": "medusa-nextjs-storefront",
+      "name": "Medusa Next.js Storefront (Reference)",
+      "category": "ecommerce-storefront",
+      "tags": ["ecommerce", "checkout", "collections", "storefront", "retail"],
+      "best_for": "Brand-led online stores with collection filters, variant selection, and multi-step checkout UI.",
+      "avoid_for": "Internal SaaS tools or personal blogs.",
+      "preset_compatibility": ["fullstack-web-app", "existing-project"],
+      "source_url": "https://github.com/medusajs/nextjs-starter-medusa",
+      "demo_url": "https://next.medusajs.com/",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "editorial retail with calm neutral surfaces and crisp product cards",
+        "typography": "refined sans-serif with clear price/variant hierarchy",
+        "density": "airy",
+        "color_modes": ["light"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Archived reference repo: reuse collection filter layout, product detail structure, and checkout step UX; implement server-side pricing/order integrity independently."
+      }
+    },
+    {
+      "id": "brittany-chiang-portfolio",
+      "name": "Editorial Developer & Studio Portfolio",
+      "category": "portfolio-agency-brand",
+      "tags": ["portfolio", "personal-brand", "case-study", "minimal", "editorial"],
+      "best_for": "Personal portfolios, creative developer showcases, and single-page or lean multi-page brand sites.",
+      "avoid_for": "Multi-user SaaS workspaces or e-commerce stores.",
+      "preset_compatibility": ["static-site"],
+      "source_url": "https://github.com/bchiang7/v4",
+      "demo_url": "https://v4.brittanychiang.com/",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "focused editorial showcase with numbered section rhythm",
+        "typography": "clean sans paired with monospace metadata accents",
+        "density": "airy",
+        "color_modes": ["dark", "light"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Adapt section pacing and project-spotlight layout using presets/static-site.md (no auth, no DB); customize palette and typography tokens for the user's brand."
+      }
+    },
+    {
+      "id": "astrowind-agency-site",
+      "name": "AstroWind Agency & Marketing Showcase",
+      "category": "portfolio-agency-brand",
+      "tags": ["agency", "portfolio", "static-site", "seo", "performance", "tailwind"],
+      "best_for": "Design/engineering agencies, creative studios, and fast static marketing sites with high Core Web Vitals.",
+      "avoid_for": "Authenticated multi-tenant applications.",
+      "preset_compatibility": ["static-site", "existing-project"],
+      "source_url": "https://github.com/onwidget/astrowind",
+      "demo_url": "https://astrowind.vercel.app",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "structured editorial agency layout with strong visual hierarchy",
+        "typography": "bold display headings with crisp body copy",
+        "density": "balanced",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Use page composition and responsive grid rhythm; keep static-site discipline (no unnecessary backend) and remove any fabricated stats/testimonials."
+      }
+    },
+    {
+      "id": "tailwind-nextjs-starter-blog",
+      "name": "Tailwind Next.js Editorial Blog",
+      "category": "portfolio-agency-brand",
+      "tags": ["blog", "personal-brand", "mdx", "writing", "portfolio", "nextjs"],
+      "best_for": "Writer/founder personal sites, engineering blogs, and content-first portfolio hubs.",
+      "avoid_for": "Complex dashboards or transactional apps.",
+      "preset_compatibility": ["static-site", "existing-project"],
+      "source_url": "https://github.com/timlrx/tailwind-nextjs-starter-blog",
+      "demo_url": "https://tailwind-nextjs-starter-blog.vercel.app/",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "calm, reading-first editorial layout",
+        "typography": "high-legibility prose measure (65-75ch) with clean tag badges",
+        "density": "airy",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Adapt article list, tag filtering, and reading layout into CSS tokens; keep static generation and semantic landmarks."
+      }
+    },
+    {
+      "id": "fumadocs-knowledge-base",
+      "name": "Fumadocs Documentation & Knowledge Base",
+      "category": "docs-knowledge-base-blog",
+      "tags": ["docs", "knowledge-base", "mdx", "search", "nextjs", "handbook"],
+      "best_for": "Product documentation, developer portals, internal handbooks, and structured knowledge bases.",
+      "avoid_for": "Visual photography portfolios or e-commerce checkouts.",
+      "preset_compatibility": ["static-site", "existing-project"],
+      "source_url": "https://github.com/fuma-nama/fumadocs",
+      "demo_url": "https://fumadocs.dev",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "crisp technical documentation with three-column navigation + TOC",
+        "typography": "readable UI sans paired with monospace code blocks",
+        "density": "balanced",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Adopt sidebar tree, on-page TOC, and search dialog ergonomics; ensure keyboard navigation and WCAG 2.2 AA contrast in both themes."
+      }
+    },
+    {
+      "id": "nextra-docs-template",
+      "name": "Nextra Docs Template",
+      "category": "docs-knowledge-base-blog",
+      "tags": ["docs", "nextjs", "mdx", "wiki", "guide"],
+      "best_for": "Lightweight project wikis, API guides, and clean MDX documentation sites.",
+      "avoid_for": "Multi-tenant transactional SaaS dashboards.",
+      "preset_compatibility": ["static-site", "existing-project"],
+      "source_url": "https://github.com/shuding/nextra-docs-template",
+      "demo_url": "https://nextra-docs-template.vercel.app",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "minimalist paper-like technical guide",
+        "typography": "clean sans-serif prose with clear heading anchors",
+        "density": "airy",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Reuse sidebar + prose + callout layout conventions; style exclusively via CSS custom properties."
+      }
+    },
+    {
+      "id": "starlight-docs-portal",
+      "name": "Astro Starlight Docs Portal",
+      "category": "docs-knowledge-base-blog",
+      "tags": ["docs", "astro", "accessibility", "i18n", "knowledge-base"],
+      "best_for": "Fast, accessible, multi-language documentation hubs and static reference portals.",
+      "avoid_for": "Dynamic client-heavy SaaS workspaces.",
+      "preset_compatibility": ["static-site"],
+      "source_url": "https://github.com/withastro/starlight",
+      "demo_url": "https://starlight.astro.build",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "accessible, high-contrast technical reference",
+        "typography": "clear hierarchical sans with crisp code blocks",
+        "density": "balanced",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Adopt navigation structure, skip-links, and i18n switcher patterns; preserve strict static-site simplicity."
+      }
+    },
+    {
+      "id": "calcom-booking-patterns",
+      "name": "Cal.com Scheduling & Booking UI Patterns",
+      "category": "booking-studio-local-business",
+      "tags": ["booking", "appointments", "calendar", "studio", "scheduling", "local-business"],
+      "best_for": "Appointment booking flows, studio session scheduling, and time-slot selection interfaces.",
+      "avoid_for": "Static one-page brochures without scheduling or inquiry flows.",
+      "preset_compatibility": ["fullstack-web-app", "existing-project"],
+      "source_url": "https://github.com/calcom/cal.com",
+      "demo_url": "https://cal.diy",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "calm, trustworthy two-column booking card (service summary + slot picker)",
+        "typography": "clean UI sans with tabular numerals for dates and time slots",
+        "density": "balanced",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Adapt only the split-pane booking/time-slot UI pattern and mobile step flow; build persistence, timezone handling, and auth on templates/fullstack/."
+      }
+    },
+    {
+      "id": "vercel-event-schedule-kit",
+      "name": "Studio & Event Schedule Showcase (Reference)",
+      "category": "booking-studio-local-business",
+      "tags": ["event", "schedule", "studio", "local-business", "speakers", "venue"],
+      "best_for": "Workshops, local studio programs, event schedules, and venue showcase pages.",
+      "avoid_for": "Complex multi-tenant billing dashboards.",
+      "preset_compatibility": ["static-site", "fullstack-web-app"],
+      "source_url": "https://github.com/vercel/virtual-event-starter-kit",
+      "demo_url": "https://demo.vercel.events",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "editorial schedule grid with speaker/session cards",
+        "typography": "bold display titles with compact schedule metadata",
+        "density": "balanced",
+        "color_modes": ["dark", "light"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Archived reference repo: adapt schedule timeline and venue card layout; ensure WCAG AA contrast and 7 UI states on registration forms."
+      }
+    },
+    {
+      "id": "assistant-ui-chat",
+      "name": "Assistant UI Chat & Prompt Workspace",
+      "category": "ai-chat-prompt-ui",
+      "tags": ["ai", "chat", "prompt", "streaming", "assistant", "react"],
+      "best_for": "AI copilot interfaces, streaming chat workspaces, and tool-call / citation UIs.",
+      "avoid_for": "Traditional marketing sites or static blogs.",
+      "preset_compatibility": ["fullstack-web-app", "python-fastapi-ai", "existing-project"],
+      "source_url": "https://github.com/assistant-ui/assistant-ui",
+      "demo_url": "https://www.assistant-ui.com",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "focused conversational workspace with clear user/assistant turn separation",
+        "typography": "high-legibility reading sans with monospace code/tool output blocks",
+        "density": "balanced",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Adapt thread sidebar, composer bar, and streaming message layout; back API calls with server-side auth, rate limiting, and optional Python/FastAPI AI service."
+      }
+    },
+    {
+      "id": "chatbot-ui-workspace",
+      "name": "Chatbot UI Prompt & Thread Interface",
+      "category": "ai-chat-prompt-ui",
+      "tags": ["ai", "chatbot", "prompts", "threads", "sidebar", "nextjs"],
+      "best_for": "Multi-thread AI chat apps, prompt library interfaces, and internal AI assistants.",
+      "avoid_for": "Public brochure sites or e-commerce storefronts.",
+      "preset_compatibility": ["fullstack-web-app", "python-fastapi-ai"],
+      "source_url": "https://github.com/mckaywrigley/chatbot-ui",
+      "demo_url": "https://JoinTakeoff.com",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "utilitarian two-pane chat + prompt sidebar",
+        "typography": "compact UI sans with clear markdown/code rendering",
+        "density": "compact",
+        "color_modes": ["dark", "light"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Reuse thread-list + prompt-drawer layout; enforce templates/fullstack/ session auth, tenant scoping, and no client-side API key exposure."
+      }
+    },
+    {
+      "id": "openalternative-directory",
+      "name": "OpenAlternative Directory & Listing",
+      "category": "directory-marketplace",
+      "tags": ["directory", "listing", "marketplace", "filter", "search", "catalog"],
+      "best_for": "Curated directories, service/tool listings, searchable catalogs, and marketplace browse views.",
+      "avoid_for": "Single-page portfolios or linear documentation.",
+      "preset_compatibility": ["fullstack-web-app", "static-site", "existing-project"],
+      "source_url": "https://github.com/piotrkulpinski/openalternative",
+      "demo_url": "https://openalternative.co",
+      "license": "CC0-1.0",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "clean card-grid directory with faceted search and category pills",
+        "typography": "crisp sans-serif with scannable badge/tag metadata",
+        "density": "balanced",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Adapt filterable directory grid and detail-page structure; keep filter/sort/pagination state in URL searchParams and enforce bounded queries."
+      }
+    },
+    {
+      "id": "blazity-next-enterprise",
+      "name": "Next.js Enterprise B2B Foundation",
+      "category": "corporate-b2b",
+      "tags": ["corporate", "b2b", "enterprise", "nextjs", "tailwind", "testing"],
+      "best_for": "Corporate B2B sites, enterprise product portals, and engineering-led company websites.",
+      "avoid_for": "Playful personal portfolios or hobbyist blogs.",
+      "preset_compatibility": ["static-site", "fullstack-web-app", "existing-project"],
+      "source_url": "https://github.com/blazity/next-enterprise",
+      "demo_url": "https://next-enterprise.vercel.app",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "authoritative B2B corporate layout with disciplined grid structure",
+        "typography": "strong corporate sans-serif with clear section contrast",
+        "density": "balanced",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Use B2B section framing and enterprise trust-page structure; apply design-system.md tokens and avoid fabricated client logos or metrics."
+      }
+    },
+    {
+      "id": "shadcn-ui-primitives",
+      "name": "Shadcn UI Accessible Blocks & Primitives",
+      "category": "corporate-b2b",
+      "tags": ["ui-blocks", "primitives", "accessibility", "b2b", "tailwind", "components"],
+      "best_for": "Custom B2B web apps and corporate portals needing accessible dialogs, forms, tables, and block compositions.",
+      "avoid_for": "Unmodified copy-paste defaults without custom CSS tokens.",
+      "preset_compatibility": ["fullstack-web-app", "static-site", "existing-project"],
+      "source_url": "https://github.com/shadcn-ui/ui",
+      "demo_url": "https://ui.shadcn.com",
+      "license": "MIT",
+      "license_verified_date": "2026-12-03",
+      "visual_direction": {
+        "tone": "neutral accessible component foundation customized via domain CSS tokens",
+        "typography": "tokenized display/body/mono pairing defined per project",
+        "density": "balanced",
+        "color_modes": ["light", "dark"]
+      },
+      "adaptation_strategy": {
+        "mode": "layout-and-tokens-only",
+        "notes": "Use accessible primitive patterns (keyboard/ARIA) styled exclusively with project CSS custom properties; never ship default Zinc look unmodified."
+      }
+    }
+  ]
+}
