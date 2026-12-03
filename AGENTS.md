@@ -11,6 +11,7 @@ Shared entry point for coding agents operating in this blueprint repository (`we
 5. **Real migrations & negative tests:** Never use `drizzle-kit push` or `seed` in production. Test negative auth, RBAC, tenant isolation, mass assignment, CSRF, and concurrency against real migrations.
 6. **Honest verification & license hygiene:** Report only commands actually run in this session; clearly separate unrun/blocked checks. Never claim "100% secure" or zero vulnerabilities. Never copy verbatim from files without an explicit open-source license (`docs/references.md`).
 7. **Sync adapters:** Do not hand-edit generated adapter files (`CLAUDE.md`, `GEMINI.md`, `.cursor/rules/*`, `.github/copilot-instructions.md`, `.github/instructions/*`); regenerate via `npm run sync:adapters`.
+8. **Licensed catalog selection (`templates/catalog.json`):** For new sites/apps, scan `templates/catalog.json`, select 1 primary template (and up to 2 alternatives), record `id`, `license`, and `source_url` in the brief/decisions, and adapt **layout & tokens only** without weakening `templates/fullstack/` security, RBAC, WCAG 2.2 AA, or the 7 UI states.
 
 ## 2. Exact Workspace Commands
 
@@ -21,8 +22,8 @@ Run from repository root (`package.json`):
 | `npm run doctor` | Check Node >= 20, npm, Git, optional Docker/`psql`, and `.env` status |
 | `npm run check:adapters` | Verify generated cross-tool adapters match `scripts/sync-adapters.mjs` |
 | `npm run sync:adapters` | Regenerate `CLAUDE.md`, `GEMINI.md`, `.cursor/`, and `.github/` instruction pointers |
-| `npm run test:repo` | Run repository structure, adapter sync, and `create-project` smoke tests |
-| `npm run create:project -- --name <app> --target <dir>` | Scaffold a new downstream full-stack project with `.blueprint-manifest.json` |
+| `npm run test:repo` | Run repository structure, catalog validation, adapter sync, and `create-project` smoke tests |
+| `npm run create:project -- --name <app> --target <dir> [--template <id>]` | Scaffold a new downstream full-stack project with `.blueprint-manifest.json` (`--list-templates` lists catalog) |
 | `npm run verify` | Run `doctor`, `check:adapters`, `test:repo`, and fullstack lint/typecheck/test/build |
 | `npm run fullstack:install` | Frozen install (`npm ci`) inside `templates/fullstack` |
 | `npm run fullstack:dev` | Start local Next.js dev server for `templates/fullstack` |
@@ -49,6 +50,7 @@ Read ONLY the standards and presets relevant to the active task:
 | OWASP ASVS v5.0.0 controls, auth, CSRF, rate limits | `standards/security.md`, `SECURITY.md` |
 | Negative tests, CI, SEO, health, deploy, backups | `standards/testing-and-ops.md`, `docs/deployment.md` |
 | Brochure / portfolio site (guide only, no scaffold) | `presets/static-site.md`, `examples/briefs/01-photographer-portfolio.md` |
+| Licensed open-source UI/layout template catalog | `templates/catalog.json` |
 | Next.js + Drizzle + PostgreSQL multi-tenant app | `presets/fullstack-web-app.md`, `templates/fullstack/` |
 | Existing codebase incremental adoption | `presets/existing-project.md` |
 | Separate Python / FastAPI / AI service | `presets/python-fastapi-ai.md` |

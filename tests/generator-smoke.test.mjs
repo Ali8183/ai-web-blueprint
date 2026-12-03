@@ -26,6 +26,48 @@ function runNpmInDir(cwd, args, env) {
   });
 }
 
+test("create-project lists catalog templates and validates --template", () => {
+  const listRes = runGenerator(["--list-templates"]);
+  assert.equal(listRes.status, 0, `list-templates failed:\n${listRes.stderr}`);
+  assert.match(listRes.stdout, /shadcn-admin-dashboard/);
+
+  const badTemplateRes = runGenerator([
+    "--name",
+    "valid-app",
+    "--target",
+    path.join(os.tmpdir(), "wb-bad-tpl"),
+    "--template",
+    "non-existent-template",
+  ]);
+  assert.notEqual(badTemplateRes.status, 0);
+  assert.match(badTemplateRes.stderr, /Unknown --template/i);
+
+  const tempParent = fs.mkdtempSync(path.join(os.tmpdir(), "wb-tpl-"));
+  const targetDir = path.join(tempParent, "ledger-app");
+  try {
+    const okRes = runGenerator([
+      "--name",
+      "ledger-app",
+      "--target",
+      targetDir,
+      "--template",
+      "shadcn-admin-dashboard",
+    ]);
+    assert.equal(okRes.status, 0, `create-project --template failed:\n${okRes.stderr}`);
+    const manifest = JSON.parse(
+      fs.readFileSync(path.join(targetDir, ".blueprint-manifest.json"), "utf8")
+    );
+    assert.equal(manifest.selectedTemplate?.id, "shadcn-admin-dashboard");
+    assert.equal(manifest.selectedTemplate?.license, "MIT");
+    assert.equal(
+      manifest.selectedTemplate?.sourceUrl,
+      "https://github.com/satnaing/shadcn-admin"
+    );
+  } finally {
+    fs.rmSync(tempParent, { recursive: true, force: true });
+  }
+});
+
 test("create-project rejects invalid names and non-empty target without --force", () => {
   const badNameRes = runGenerator([
     "--name",

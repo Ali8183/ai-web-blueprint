@@ -13,7 +13,7 @@
     "check:adapters": "node scripts/sync-adapters.mjs --check",
     "create:project": "node scripts/create-project.mjs",
     "test:adapters": "node --test tests/adapter-sync.test.mjs",
-    "test:repo": "node --test tests/repo-structure.test.mjs tests/generator-smoke.test.mjs tests/adapter-sync.test.mjs",
+    "test:repo": "node --test tests/repo-structure.test.mjs tests/catalog.test.mjs tests/generator-smoke.test.mjs tests/adapter-sync.test.mjs",
     "fullstack:install": "npm --prefix templates/fullstack ci",
     "fullstack:dev": "npm --prefix templates/fullstack run dev",
     "fullstack:lint": "npm --prefix templates/fullstack run lint",

@@ -13,6 +13,7 @@ Activate before creating scaffolds, schemas, or UI code whenever starting a new 
 
 ## Inputs
 - User's site/app idea or feature request
+- Licensed template catalog: [templates/catalog.json](../../../templates/catalog.json)
 - Canonical discovery & architecture rules: [standards/product-discovery.md](../../../standards/product-discovery.md), [standards/architecture-and-stack.md](../../../standards/architecture-and-stack.md)
 - Templates: [project/brief.template.md](../../../project/brief.template.md), [project/acceptance-criteria.template.md](../../../project/acceptance-criteria.template.md), [project/decisions.template.md](../../../project/decisions.template.md), [project/traceability-matrix.template.md](../../../project/traceability-matrix.template.md)
 
@@ -29,7 +30,11 @@ Activate before creating scaffolds, schemas, or UI code whenever starting a new 
 3. If critical dimensions are missing and would alter architecture or security, ask focused clarifying questions before implementing; mark any unavoidable defaults explicitly as `[ASSUMPTION]`.
 4. Convert vague quality adjectives ("modern", "clean", "fast", "secure") into observable layout, CWV, and security criteria.
 5. Select the single matching profile in `presets/` (`static-site`, `fullstack-web-app`, `existing-project`, `python-fastapi-ai`, or escalate for mandatory human review if high-risk/regulated PCI/HIPAA). Confirm simple static/brochure sites do NOT add auth, databases, or admin panels.
-6. Assign sequential `REQ-001`, `REQ-002`, ... IDs and draft the target project's `project/brief.md`, `project/acceptance-criteria.md`, `project/decisions.md` (ADRs), and initial `project/traceability-matrix.md`.
+6. Scan `templates/catalog.json` against the request's domain, target audience, selected preset, and visual tone:
+   - Select **1 primary open-source template** (and optionally up to **2 close alternatives** with brief rationale).
+   - Record the selected template's `id`, `license`, `source_url`, and selection rationale in `project/brief.md` and `project/decisions.md`.
+   - Unless the user specifies another option, lock this template as the visual direction and layout reference (`layout-and-tokens-only`) and proceed with implementation—never copying raw code blindly or bypassing `templates/fullstack/` security (`better-auth`, Drizzle, RBAC, tenant isolation, CSRF, security headers), WCAG 2.2 AA, or the 7 UI states.
+7. Assign sequential `REQ-001`, `REQ-002`, ... IDs and draft the target project's `project/brief.md`, `project/acceptance-criteria.md`, `project/decisions.md` (ADRs), and initial `project/traceability-matrix.md`.
 
 ## Outputs
 - Completed `project/brief.md` with 7 dimensions, selected preset, and `REQ-XXX` table

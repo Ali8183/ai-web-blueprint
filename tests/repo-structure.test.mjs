@@ -73,6 +73,7 @@ const REQUIRED_FILES = [
   "scripts/create-project.mjs",
   "scripts/sync-adapters.mjs",
   "scripts/verify-all.mjs",
+  "templates/catalog.json",
   "templates/fullstack/package.json",
   "templates/fullstack/package-lock.json",
   "templates/fullstack/.env.example",

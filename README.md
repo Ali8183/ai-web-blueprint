@@ -43,7 +43,11 @@ On macOS/Linux, replace `Copy-Item templates\fullstack\.env.example templates\fu
 To scaffold a clean new project outside this blueprint repository:
 
 ```powershell
-npm run create:project -- --name my-studio-app --target C:\path\to\my-studio-app
+# List licensed open-source UI/layout references in templates/catalog.json
+npm run create:project -- --list-templates
+
+# Scaffold with an optional catalog reference recorded in .blueprint-manifest.json
+npm run create:project -- --name my-studio-app --target C:\path\to\my-studio-app --template shadcn-admin-dashboard
 ```
 
 See [`docs/usage.md`](docs/usage.md) for detailed workflows with AI CLI/IDE agents vs. chat-only models.
@@ -59,6 +63,7 @@ See [`docs/usage.md`](docs/usage.md) for detailed workflows with AI CLI/IDE agen
 | `project/` & `examples/` | Reusable brief/AC/decision/task/traceability templates and 3 worked briefs |
 | `adapters/`, `.agents/`, `.cursor/` | Cross-tool skill & rule adapters kept in sync via `scripts/sync-adapters.mjs` |
 | `templates/fullstack/` | Runnable "Atölye Pusula" Next.js + Drizzle + PostgreSQL/PGlite reference app |
+| `templates/catalog.json` | Licensed (`MIT`/`CC0-1.0`) open-source UI/layout template registry for `scope-and-brief` & `--template` |
 | `scripts/` & `tests/` | `doctor`, `sync-adapters`, `create-project`, `verify-all`, and repo/smoke tests |
 | `docs/` | Architecture decisions, usage, upgrades, deployment, privacy, performance, design review, references |
 
