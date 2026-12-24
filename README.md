@@ -2,6 +2,10 @@
 
 A practical, spec-driven engineering blueprint (`ai-web-blueprint`, published at the root `package.json` and `AGENTS.md` under package name `web-blueprint`), multi-agent governance system, and runnable full-stack Next.js reference template built to turn vague AI coding prompts into verified, maintainable web applications.
 
+![Atölye Pusula desktop home screen](docs/screenshots/home-1440x900.png)
+
+[Mobile view](docs/screenshots/home-360x800.png) · [Ledger view](docs/screenshots/ledger-1440x900.png)
+
 > [!NOTE]
 > **Language Guides:** Looking for step-by-step Turkish instructions for Windows PowerShell and AI coding agents? See [`README.tr.md`](README.tr.md) and [`BOOTSTRAP_PROMPT.md`](BOOTSTRAP_PROMPT.md).
 
